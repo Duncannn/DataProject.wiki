@@ -4,5 +4,18 @@
 * Played around with the payoff graph, thinking about how to implement the option graphs
 * Thinking about creating a vertical brush
 
-### Tuesday 13 Jan 2015
-* At the office, try to do something in the evening?
+
+***
+
+### _Tuesday 13 Jan 2015_
+* _At the office, try to do something in the evening?_
+
+### _Wednesday 14 Jan 2015_
+* _Code review_
+
+### _Thursday 15 Jan 2015_
+* _At the office, try to do something in the evening?_
+
+### _Friday 13 Jan 2015_
+* _Beta version_
+* _Update design document_
