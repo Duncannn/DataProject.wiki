@@ -8,12 +8,13 @@
 * Added a vertical brush and subsequently kind of changed the layout
 * Cleaned up the code and added some comments
 
-
+### Wednesday 14 Jan 2015
+* Did my code review with Jiri
+* Fixed the JSON option data
+* Hardcoded an option line
+* x axis of the payoff graph is now able to move to the zero point of the y axis
 
 ***
-### _Wednesday 14 Jan 2015_
-* _Code review_
-
 ### _Thursday 15 Jan 2015_
 * _At the office, try to do something in the evening?_
 
