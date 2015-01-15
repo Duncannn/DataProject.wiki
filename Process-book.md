@@ -14,9 +14,13 @@
 * Hardcoded an option line
 * x axis of the payoff graph is now able to move to the zero point of the y axis
 
+### Thursday 15 Jan 2015
+* Incorporated the stock splits for Colgate, Apple and Master Card
+* Made my option data much smaller and am now able to use it for my payoff graph
+* My program now randomly picks a call and put option for each stock after buying shares
+
+
 ***
-### _Thursday 15 Jan 2015_
-* _At the office, try to do something in the evening?_
 
 ### _Friday 13 Jan 2015_
 * _Beta version_
