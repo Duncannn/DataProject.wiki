@@ -30,3 +30,10 @@
 * Payoff graph gets updated correctly now, no random options, but user specified
 * Amount of stocks selected with a slider
 * Code isn't pretty and kind of weird on some parts, should do something about that on Monday/Tuesday
+
+***
+### Monday 19 Jan 2015_
+* _Aiming to implement being able to add and decrease options_
+* _Start with creating the tour: create some hidden div elements and make them visible when someone presses the "tour button"_
+* _Implement the strategies_
+* _Have to be able to short stocks and options (interest of 5% pm)!!!!_
