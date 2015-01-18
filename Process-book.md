@@ -19,9 +19,8 @@
 * Made my option data much smaller and am now able to use it for my payoff graph
 * My program now randomly picks a call and put option for each stock after buying shares
 
+### Friday 16 Jan 2015
+* Started working on the bar chart for the options
 
-***
-
-### _Friday 13 Jan 2015_
-* _Beta version_
-* _Update design document_
+### Saturday 17 Jan 2015
+* Finished the bar charts and started editing/designing the layout of the visualisation
