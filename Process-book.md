@@ -24,3 +24,9 @@
 
 ### Saturday 17 Jan 2015
 * Finished the bar charts and started editing/designing the layout of the visualisation
+
+### Sunday 18 Jan 2015
+* After clicking on one of the option bar charts you buy that option
+* Payoff graph gets updated correctly now, no random options, but user specified
+* Amount of stocks selected with a slider
+* Code isn't pretty and kind of weird on some parts, should do something about that on Monday/Tuesday
