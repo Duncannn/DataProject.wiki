@@ -32,7 +32,7 @@
 * Code isn't pretty and kind of weird on some parts, should do something about that on Monday/Tuesday
 
 ***
-### Monday 19 Jan 2015_
+### _Monday 19 Jan 2015_
 * _Aiming to implement being able to add and decrease options_
 * _Start with creating the tour: create some hidden div elements and make them visible when someone presses the "tour button"_
 * _Implement the strategies_
