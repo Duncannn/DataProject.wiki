@@ -41,9 +41,9 @@
 ***
 Questions:
 * Payoff result code very untidy:
-1. Object with 8 different (initially empty) lists
-2. Calculation of everything really sucks
-3. Removing all the graphs and then plotting most of them again, very unhandy, but is the other way easy to implement, as I have to hand pick the lines that are to be removed? 
+ - Object with 8 different (initially empty) lists
+ - Calculation of everything really sucks
+ - Removing all the graphs and then plotting most of them again, very unhandy, but is the other way easy to implement, as I have to hand pick the lines that are to be removed? 
 * I'm removing all the bars from the option chart, is there an easier way? (Hidden until I click the legend, and hide again when no legend is clicked)
 * Are bars suitable for the options?
 * Opacity SVG element for when I want to do the tour
