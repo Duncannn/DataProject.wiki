@@ -31,19 +31,19 @@
 * Amount of stocks selected with a slider
 * Code isn't pretty and kind of weird on some parts, should do something about that on Monday/Tuesday
 
-***
-### _Monday 19 Jan 2015_
-* _Aiming to implement being able to add and decrease options_
-* _Start with creating the tour: create some hidden div elements and make them visible when someone presses the "tour button"_
-* _Implement the strategies_
-* _Have to be able to short stocks and options (interest of 5% pm)!!!!_
+### Monday 19 Jan 2015
+* Able to add and decrease options
+* Got most of the text for the tour, just need to figure out the box dimensions etc to place them
+* Implemented one strategy, not sure how to do the others yet as there are so many exceptions and possible ways of creating the strats :/
 
 ***
-Questions:
-* Payoff result code very untidy:
- - Object with 8 different (initially empty) lists
- - Calculation of everything really sucks
- - Removing all the graphs and then plotting most of them again, very unhandy, but is the other way easy to implement, as I have to hand pick the lines that are to be removed? 
+
+### _Tuesday 20 Jan 2015_
+* _At the office, try to do something in the evening_
+
+***
+
+Questions/observations:
 * I'm removing all the bars from the option chart, is there an easier way? (Hidden until I click the legend, and hide again when no legend is clicked)
-* Are bars suitable for the options?
 * Opacity SVG element for when I want to do the tour
+* Have to be able to short stocks and options (interest of 5% pm)!!!!
