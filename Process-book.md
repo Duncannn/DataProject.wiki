@@ -36,14 +36,21 @@
 * Got most of the text for the tour, just need to figure out the box dimensions etc to place them
 * Implemented one strategy, not sure how to do the others yet as there are so many exceptions and possible ways of creating the strats :/
 
-***
 
-### _Tuesday 20 Jan 2015_
-* _At the office, try to do something in the evening_
+
+### Tuesday 20 Jan 2015
+* Cleaned up the code a little bit
+
+### Wednesday 21 Jan 2015
+* Code review Jiri
+* Implemented the other strategies and edited some code at the payoff part
+
+### Thursday 22 Jan 2015
+* Created the tour and wrote the about section.
+* Edited the strategies a little bit
+* Worked on the layout
 
 ***
 
 Questions/observations:
-* I'm removing all the bars from the option chart, is there an easier way? (Hidden until I click the legend, and hide again when no legend is clicked)
-* Opacity SVG element for when I want to do the tour
 * Have to be able to short stocks and options (interest of 5% pm)!!!!
