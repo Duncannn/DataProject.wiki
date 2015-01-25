@@ -50,6 +50,13 @@
 * Edited the strategies a little bit
 * Worked on the layout
 
+
+### Friday 23 - Sunday 25 Jan 2015
+* Finalised the tour, created buttons for the tour (start, next and close)
+* Added the new data and finished the results
+* Instead of the true payoff, added a discretization scheme (Euler) to simulate the stock prices:
+ST = S0*exp(sum_i=1^T[mu - .5*sigma^2)*dt + sigma*normpdf(0,1)*sqrt(dt)]) where T = 14 and dt = (14/252/1000)
+* Added a vertical line to show where the stock price is after pressing the investment button
 ***
 
 Questions/observations:
