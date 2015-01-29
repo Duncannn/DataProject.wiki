@@ -24,7 +24,7 @@ in stocks and options.
 
 ##Project
 
-In this project I will visualise 8 different stocks, where the user is able to select stocks and zoom into them, both vertically and horizontally. After the user has selected his preferred stock, he can invest in shares, in random options, and in different option strategies. The program shows the user the payoff function of each of the stocks. For the random options, the user has the choice to select out of a range of strike prices. Examples of the strategies are bear, bull, butterfly, straddle and strangle spreads, but there are many more.
+In this project I will visualise 8 different stocks, where the user is able to select stocks and zoom into them, both vertically and horizontally. After the user has selected his preferred stock, he can invest in shares, in random options, and in different option strategies. The program shows the user the payoff function of each of the stocks. For the random options, the user has the choice to select out of a range of strike prices. The strategies considered are bull, bear, back, straddle and butterfly spreads.
   
 ##Data
 
@@ -34,14 +34,14 @@ Data to be used was obtained via Yahoo Finance on January 2nd and 24th of 2015. 
 
 **Data Refinement**
 
-The excel sheets for each stock that YF gives has a lot of information on it, and I only needed the date and the closing price. I transferred all the data into a single file and savid it as csv. The option data needed a lot of refinement as there can be up to 100 options for each stock. I decided to only use strike price increments of $5 for the larger stocks and $2 for the smaller stocks.
+The excel sheets for each stock that YF gives has a lot of information on it, and I only needed the date and the closing price. I transferred all the data into a single file and saved it as csv. The option data needed a lot of refinement as there can be up to 100 options for each stock. I decided to only use strike price increments of $5 for the larger stocks and $2 for the smaller stocks.
 
 **Data conversion**
 
 The stock data was converted into JSON data by codebeautify.org. I decided to have my stock JSON as:
 PICTUREE
 
-The option data was a little different, as I have to have to option to select either call or put options from a specific stock, using a python script i converted the option data to the form:
+The option data was a little different, as I have to have the option to select either call or put options from a specific stock, using a python script I converted the option data to the form:
 PICTUREE
 
 ## Visualising the Data
@@ -52,22 +52,22 @@ D3 plays a major part in my visualisation. It is used to visualise my stock and 
 
 **Line chart (stocks)**
 
-To display the stock data I used a line chart, with an x-axis of time and y-axis of price. Some elements of each graph are not able to be captures because the data is relatively long, thus I added a horizontal and vertical brush so that the user can inspect graphs in more detail.
-An important aspect in the line charts is that the user must be able to distinguish the lines from each other. D3 has a 10 category scale which is able to do that.
+To display the stock data I used a line chart, with an x-axis of time and y-axis of price. Some elements of each graph are not able to be captured because the data is relatively long, thus I added a horizontal and vertical brush so that the user can inspect graphs in more detail.
+An important aspect in the line charts is that the user must be able to distinguish the lines from each other. D3 has a 10 category color scale which is perfect for my visualisation.
 
 **Legend (stocks)**
 
-The user must be able to activate and recognise stocks. Initially my idea was to click on the stock line itself, but this posed some problems and I decided that a better solution would be to select on a legend. The legend name colors are the same as the line chart colors.
+The user must be able to activate and recognise his selected stock. Initially my idea was to click on the stock line itself, but this posed some problems and I decided that a better solution would be to select on a legend. The legend name colors are the same as the line chart colors.
 
 **Bar chart (options)**
 
-I incorporated bar charts for the data as that seemed more suitable than a scatterplot. it may seem a bit misleading at first, as the user may think the horizontal axis of the charts are numbers, but in fact they are prices. The color of the bar chart is the default color, as I say no need to change it. By clicking on one of the bars the user has the option to invest in that option. The ranges are -15 to 15.
+I incorporated bar charts for the data as that seemed more suitable than a scatterplot. it may seem a bit misleading at first, as the user may think the horizontal axis of the charts are numbers, but in fact they are prices. The color of the bar chart is the default color, as I saw no need to change it. By clicking on one of the bars the user has the option to invest in that option. he can buy or sell a maximum of 15 options of the same strike.
 
 **Line chart (payoff)**
 
 Finally the investment has to be visualised. This is done by another line chart. Each investment has a specific payoff at future stock price. Stock prices usually do not move more than $30 in the 3 week time frame, thus the domain of the graph is [-30 + stockPrice, 30 + stockPrice].
 
-The line chart is updated each time the user selects an invesment. The range of the chart changes to the maximum and the minimum of all the lines. If the user wants to invest in more than 5 types, the graph becomes very chaotic, so I decided to have a maximum of 5 graphs, one of which is the graph that adds up all the elements of the seperate graphs (the total profit). As this is the most important line, the stoke width is increased so that it stands out. I also decided to give it the same color as the stock color, and change the other lines to maroon, dashed and with a decreased opacity.
+The line chart is updated each time the user selects an invesment. The range of the chart changes to the maximum and the minimum of all the lines. If the user wants to invest in more than 5 types, the graph becomes very chaotic, so I decided to have a maximum of 5 graphs, one of which is the graph that adds up all the elements of the seperate graphs (the total profit). As this is the most important line, the stoke width is increased so that it stands out. I also decided to give it the same color as the stock, and change the other lines to maroon, dashed and with a decreased opacity.
 
 ## Layout Visualistion 
 
