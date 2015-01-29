@@ -63,3 +63,7 @@ ST = S0*exp(sum_i=1^T[mu - .5*sigma^2)*dt + sigma*normpdf(0,1)*sqrt(dt)]) where 
 * Added the option information in the navigation bar
 * Added a small list of terms
 * Code review
+
+### Thursday 29 Jan 2015
+* Separate files for js, html and css
+* Finished everything
