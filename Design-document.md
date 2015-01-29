@@ -30,7 +30,7 @@ In this project I will visualise 8 different stocks, where the user is able to s
 
 **Data Collection**
 
-Data to be used was obtained via Yahoo Finance on January 2nd and 24th of 2015. The former was obtained for the option prices and the latter for the stock prices. Yahoo Finance show stock prices which can be downloaded to an excel file. The option information (strike, maturity and price) had to be scraped from the options page on the site, which was also in excel format.
+Data to be used was obtained via Yahoo Finance on January 2nd and 24th of 2015. The former was obtained for the option prices and the latter for the stock prices. Yahoo Finance show stock prices which can be downloaded to an excel file. The option information (strike, maturity and price) had to be scraped from the options page on the site, which was saved as csv.
 
 **Data Refinement**
 
@@ -39,10 +39,10 @@ The excel sheets for each stock that YF gives has a lot of information on it, an
 **Data conversion**
 
 The stock data was converted into JSON data by codebeautify.org. I decided to have my stock JSON as:
-PICTUREE
+![](https://raw.githubusercontent.com/Duncannn/DataProject/master/doc/stockData.png)
 
 The option data was a little different, as I have to have the option to select either call or put options from a specific stock, using a python script I converted the option data to the form:
-PICTUREE
+![](https://raw.githubusercontent.com/Duncannn/DataProject/master/doc/optionData.png)
 
 ## Visualising the Data
 
