@@ -39,16 +39,18 @@ The excel sheets for each stock that YF gives has a lot of information on it, an
 **Data conversion**
 
 The stock data was converted into JSON data by codebeautify.org. I decided to have my stock JSON as:
+
 ![](https://raw.githubusercontent.com/Duncannn/DataProject/master/doc/stockData.png)
 
 The option data was a little different, as I have to have the option to select either call or put options from a specific stock, using a python script I converted the option data to the form:
+
 ![](https://raw.githubusercontent.com/Duncannn/DataProject/master/doc/optionData.png)
 
 ## Visualising the Data
 
 **D3.js**
 
-D3 plays a major part in my visualisation. It is used to visualise my stock and option data, aswell as my results.
+D3 plays a major part in my visualisation. It is used to visualise my stock and option data, aswel as my results.
 
 **Line chart (stocks)**
 
@@ -57,19 +59,19 @@ An important aspect in the line charts is that the user must be able to distingu
 
 **Legend (stocks)**
 
-The user must be able to activate and recognise his selected stock. Initially my idea was to click on the stock line itself, but this posed some problems and I decided that a better solution would be to select on a legend. The legend name colors are the same as the line chart colors.
+The user must be able to activate and recognise his selected stock. Initially my idea was to click on the stock line itself, but this posed some problems and I decided that a better solution would be to select on a legend. The legend name colours are the same as the line chart colours.
 
 **Bar chart (options)**
 
-I incorporated bar charts for the data as that seemed more suitable than a scatterplot. it may seem a bit misleading at first, as the user may think the horizontal axis of the charts are numbers, but in fact they are prices. The color of the bar chart is the default color, as I saw no need to change it. By clicking on one of the bars the user has the option to invest in that option. he can buy or sell a maximum of 15 options of the same strike.
+I incorporated bar charts for the data as that seemed more suitable than a scatterplot. It may seem a bit misleading at first, as the user may think the horizontal axis of the charts are numbers, but in fact they are prices. The color of the bar chart is the most used bar chart color, as I saw no need to change it (steelblue). By clicking on one of the bars the user has the option to invest in that option. he can buy or sell a maximum of 15 options of the same strike.
 
 **Line chart (payoff)**
 
 Finally the investment has to be visualised. This is done by another line chart. Each investment has a specific payoff at future stock price. Stock prices usually do not move more than $30 in the 3 week time frame, thus the domain of the graph is [-30 + stockPrice, 30 + stockPrice].
 
-The line chart is updated each time the user selects an invesment. The range of the chart changes to the maximum and the minimum of all the lines. If the user wants to invest in more than 5 types, the graph becomes very chaotic, so I decided to have a maximum of 5 graphs, one of which is the graph that adds up all the elements of the seperate graphs (the total profit). As this is the most important line, the stoke width is increased so that it stands out. I also decided to give it the same color as the stock, and change the other lines to maroon, dashed and with a decreased opacity.
+The line chart is updated each time the user selects an investment. The range of the chart changes to the maximum and the minimum of all the lines. If the user wants to invest in more than 5 types, the graph becomes very chaotic, so I decided to have a maximum of 5 graphs, one of which is the graph that adds up all the elements of the separate graphs (the total profit). As this is the most important line, the stoke width is increased so that it stands out. I also decided to give it the same color as the stock, and change the other lines to maroon, dashed and with a decreased opacity.
 
-## Layout Visualistion 
+## Layout Visualisation 
 
 This visualisation has four steps to it. First, the user is able to inspect the stock graph. In this graph, he is able to zoom both vertically as horizontally using the brushed left of and below the graph. Additionally, to select a stock, all the user has to do is click on its legend name. Secondly, the user is able to see which stock he is currently investing in, how much money he still has left, what the stock price of the selected stock is and if he wants to invest "normally" or with simulated stock paths. Thirdly we have the payoff graph, this will show the user what his payoff will be given a possible future stock price, x domains (prices) are fixed, but y domains (profits) will depend on the selected options or shares. Finally we have the investment section. Here, the user can invest in shares, option strategies and single options. After each investment, the payoff graph gets updated to what the user has specified. After changing strategies, all investment for that stock will start again. (Theoretically it is useless to invest in options and then change strategies, thus all single options will be reset).
 
