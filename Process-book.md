@@ -33,3 +33,6 @@ Started off as expected, went straight to coding my stock charts. After the firs
 * Made some layout changes, hope it looks better now (I think it does)
 * Added the total data so that now the program calculates the profit when the user wants to invest. 
 * Same final dates is kind of boring, so I added the option where the user can simulate his own stock path.
+
+## Design
+Design choices made are shown in the design document
